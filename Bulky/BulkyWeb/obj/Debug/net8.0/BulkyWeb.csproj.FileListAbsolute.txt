@@ -145,3 +145,4 @@ C:\Users\asus\Desktop\BulkyWeb\Bulky\BulkyWeb\obj\Debug\net8.0\refint\BulkyWeb.d
 C:\Users\asus\Desktop\BulkyWeb\Bulky\BulkyWeb\obj\Debug\net8.0\BulkyWeb.pdb
 C:\Users\asus\Desktop\BulkyWeb\Bulky\BulkyWeb\obj\Debug\net8.0\BulkyWeb.genruntimeconfig.cache
 C:\Users\asus\Desktop\BulkyWeb\Bulky\BulkyWeb\obj\Debug\net8.0\ref\BulkyWeb.dll
+C:\Users\asus\Desktop\BulkyWeb\Bulky\BulkyWeb\obj\Debug\net8.0\BulkyWeb.sourcelink.json
